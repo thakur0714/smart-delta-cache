@@ -1,0 +1,29 @@
+{
+  "name": "smart-delta-cache",
+  "version": "1.0.0",
+  "description": "Client-side smart delta updates using IndexedDB",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src"
+  ],
+  "keywords": [
+    "cache",
+    "delta",
+    "indexeddb",
+    "performance",
+    "react"
+  ],
+  "author": "Rohit Thakur",
+  "license": "MIT",
+  "sideEffects": false
+}
